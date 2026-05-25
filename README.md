@@ -7,7 +7,7 @@ I developed a comprehensive project in Excel, creating multiple and tables and c
 To create an interactive sales and Trend analysis dashboard to understand business performance, customer purchasing behavior, and product trends. This project helps identify important insights that can improve sales strategies and Trends.
 
 ## swiggy_dashboard Dashboard Dataset (MS Excel)
-<a href="https://github.com/harmishaborisaniya-cloud/swiggy_dashboard/blob/main/Swiggy%20Raw%20Data%20Excel.xlsx">Data_set</a>
+[Data_set](https://github.com/Kalyan-hub19/swiggy-sales-Dashboard-/blob/main/Swiggy%20Raw%20Data%20Excel.xlsx)
 
 
 * ## Questions (KPIs)
@@ -39,7 +39,8 @@ To create an interactive sales and Trend analysis dashboard to understand busine
 
 ## Dashboard
 
-<a href="https://github.com/harmishaborisaniya-cloud/swiggy_dashboard/blob/main/Swiggy_ss.png">Screenshort</a>
+[<img width="1238" height="660" alt="Swiggy_ss" src="https://github.com/user-attachments/assets/69fa6078-088c-4406-986b-8fb236890d62" />
+](https://github.com/Kalyan-hub19/swiggy-sales-Dashboard-/blob/main/Swiggy_ss.png)
 
 
 ### 📌 Project Insights
